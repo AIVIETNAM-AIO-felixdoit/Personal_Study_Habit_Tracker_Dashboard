@@ -1,0 +1,9 @@
+date,task_name,category,duration_hours,mood,energy,status,productivity_label
+2026-05-24,Python basics practice,Python,2.0,4,4,Done,Normal day
+2026-05-25,Pandas DataFrame exercises,Pandas,3.5,5,4,Done,Productive day
+2026-05-26,Read visualization notes,Visualization,1.0,3,3,Done,Normal day
+2026-05-27,Build Streamlit layout,Streamlit,2.5,4,3,Not Done,Normal day
+2026-05-28,Review Python functions,Python,0.5,2,2,Not Done,Low-energy day
+2026-05-29,Matplotlib chart practice,Visualization,3.0,4,5,Done,Productive day
+2026-05-30,do if-else practice,Exercise,2.0,4,5,Not Done,Normal day
+2026-05-30,machine learning....,Python,2.0,2,2,Done,Low-energy day

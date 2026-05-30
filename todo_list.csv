@@ -1,0 +1,5 @@
+id,created_date,task_name,category,priority,status
+1,2026-05-30,Review Python if-else,Python,High,Pending
+2,2026-05-30,Practice pandas groupby,Pandas,Medium,Pending
+3,2026-05-30,Improve dashboard README,Streamlit,Low,Done
+4,2026-05-30,làm bt CV,Python,High,Done
